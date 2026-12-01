@@ -91,10 +91,10 @@ Merged pull requests in upstream repositories:
 ### Latest articles
 
 <!-- BLOG-POST-LIST:START -->
+- [Probing Supabase RLS leaks with HEAD Prefer: count=exact &lpar;0 rows downloaded&rpar;](https://dev.to/tthanh2k6/probing-supabase-rls-leaks-with-head-prefer-countexact-0-rows-downloaded-4cif)
 - [Catching Column-Level Privilege Escalation, Non-Invoker Views, and Bundled Secrets in Supabase &lpar;v0.7.0&rpar;](https://dev.to/tthanh2k6/catching-column-level-privilege-escalation-non-invoker-views-and-bundled-secrets-in-supabase-paf)
 - [I Turned My 1,587-Skill Context Audit Into a Zero-Dependency CLI &lpar;mcp-diet&rpar;](https://dev.to/tthanh2k6/i-turned-my-1587-skill-context-audit-into-a-zero-dependency-cli-mcp-diet-41bk)
 - [Driving Android Phones Over ADB Without Screenshot Loops or Raw XML Dumps &lpar;turbo-android-mcp&rpar;](https://dev.to/tthanh2k6/driving-android-phones-over-adb-without-screenshot-loops-or-raw-xml-dumps-turbo-android-mcp-3ap5)
-- [My AI coding agent was loading 1,587 skills and 69 browser tools on every prompt](https://dev.to/tthanh2k6/my-ai-coding-agent-was-loading-1587-skills-and-69-browser-tools-on-every-prompt-116i)
 <!-- BLOG-POST-LIST:END -->
 
 ### Certificates
