@@ -25,8 +25,8 @@ Full-stack developer in Ho Chi Minh City (UTC+7). I build low-token browser/desk
 
 ### What I work on
 
-- **AI agent browser & MCP tooling:** [turbo-browser-mcp](https://github.com/Tthanh2k6/turbo-browser-mcp) (v0.7.3, 152+ stars, #7 Hacker News front page, 790 tests, npm) and [cdp-share](https://github.com/Tthanh2k6/cdp-share) to share one approved Chrome remote-debugging session across multiple agents.
-- **Supabase / Postgres security:** [supabase-rls-check](https://github.com/Tthanh2k6/supabase-rls-check), a read-only CLI, MCP server and GitHub Action (17 catalog rules, leaked `service_role` key scanner, 133 tests on PostgreSQL 15, PyPI + Glama Grade A).
+- **AI agent automation & MCP tooling (Turbo Agent Stack):** [turbo-browser-mcp](https://github.com/Tthanh2k6/turbo-browser-mcp) (`v0.7.6`, 152+ stars, #7 Hacker News front page, 790+ tests, npm), [turbo-desktop](https://github.com/Tthanh2k6/turbo-desktop) (Windows UIA3 MCP), [turbo-android](https://github.com/Tthanh2k6/turbo-android) (Android accessibility MCP), [cdp-share](https://github.com/Tthanh2k6/cdp-share) (1-Allow Chrome CDP multiplexer), and [mcp-diet](https://github.com/Tthanh2k6/mcp-diet) (MCP schema token auditor).
+- **Supabase / Postgres security:** [supabase-rls-check](https://github.com/Tthanh2k6/supabase-rls-check) & [rlsguard](https://github.com/Tthanh2k6/rlsguard) — read-only CLI, MCP server and GitHub Action (17 catalog rules, leaked `service_role` key scanner, 133 tests on PostgreSQL 15, PyPI + Glama Grade A).
 - **Production mobile & full-stack:** Full-time developer at Madalena since March 2026, where I built and shipped the customer loyalty app (React Native, Expo, TypeScript), PHP REST API, and Electron admin solo (App Store and Google Play).
 
 ### Stack
@@ -46,10 +46,12 @@ Full-stack developer in Ho Chi Minh City (UTC+7). I build low-token browser/desk
 
 ### Featured projects
 
-**[turbo-browser-mcp](https://github.com/Tthanh2k6/turbo-browser-mcp)** (`v0.7.3`, **152+ stars**, **790 tests**): Low-token Playwright MCP server with 11 batched tools, compact DOM deltas, 1-turn form filling (including disk file uploads), `$secret:NAME` output redaction, and default Submit/Pay guards. Cut 3-task Claude E2E runs from 42 turns ($0.395) to 17 turns ($0.21) on Sonnet and 18 turns ($0.015) on Haiku. `npx -y turbo-browser-mcp`
+**[turbo-browser-mcp](https://github.com/Tthanh2k6/turbo-browser-mcp)** (`v0.7.6`, **152+ stars**, **790+ tests**): Low-token Playwright MCP server (2,443 compact schema tokens) with 11 batched tools, compact DOM deltas, 1-turn form filling (including disk file uploads), `format: "structured"` JSON-LD/`__NEXT_DATA__` extraction, opt-in `--trace` JSONL flight recorder, `$secret:NAME` redaction, and default Submit/Pay guards. Cut 3-task Claude E2E runs from 42 turns ($0.395) to 17 turns ($0.21) on Sonnet and 18 turns ($0.015) on Haiku. `npx -y turbo-browser-mcp`
 [npm](https://www.npmjs.com/package/turbo-browser-mcp) · [Wiki](https://github.com/Tthanh2k6/turbo-browser-mcp/wiki) · [Release notes](https://github.com/Tthanh2k6/turbo-browser-mcp/releases) · [E2E Benchmark](https://dev.to/tthanh2k6/i-benchmarked-four-browser-mcp-stacks-with-claude-code-and-mine-lost-on-cost-first-2d8g)
 
-**[cdp-share](https://github.com/Tthanh2k6/cdp-share)**: Zero-dependency Node.js daemon that holds one approved Chrome 144+ remote-debugging connection and multiplexes isolated CDP sessions for Playwright, Puppeteer, `chrome-devtools-mcp`, and `turbo-browser-mcp`, with token auth and JSONL command logging.
+**[turbo-desktop](https://github.com/Tthanh2k6/turbo-desktop) & [turbo-android](https://github.com/Tthanh2k6/turbo-android)**: Companion MCP servers extending the same compact-snapshot + batched-action design to Windows UI Automation (UIA3) and Android Accessibility/ADB.
+
+**[cdp-share](https://github.com/Tthanh2k6/cdp-share)** & **[mcp-diet](https://github.com/Tthanh2k6/mcp-diet)**: Zero-dependency CDP session multiplexer for Chrome 144+ (1 Allow click shared across Playwright, Puppeteer, and MCP clients with token auth + JSONL logging), plus an MCP tool-schema token auditor.
 
 **[supabase-rls-check](https://github.com/Tthanh2k6/supabase-rls-check)** (**133 tests**, PyPI, Glama Grade A): Read-only PostgreSQL catalog auditor, MCP server and GitHub Action flagging 17 RLS, `SECURITY DEFINER`, grant and public-bucket issues plus leaked `service_role` keys. `pipx install supabase-rls-check`
 [PyPI](https://pypi.org/project/supabase-rls-check/) · [Glama](https://glama.ai/mcp/servers/Tthanh2k6/supabase-rls-check) · [Agensi Skill](https://www.agensi.io/skills/supabase-rls-review) · [Cursor plugin](https://github.com/Tthanh2k6/supabase-rls-plugin)
