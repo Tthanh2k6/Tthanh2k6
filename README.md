@@ -93,10 +93,10 @@ Merged pull requests in upstream repositories:
 ### Latest articles
 
 <!-- BLOG-POST-LIST:START -->
+- [9 zero-server accounting tools in single HTML files, and the XSS bugs I still hit without a backend](https://dev.to/tthanh2k6/9-zero-server-accounting-tools-in-single-html-files-and-the-xss-bugs-i-still-hit-without-a-backend-31mm)
 - [Reading JSON-LD and __NEXT_DATA__ in 204 tokens instead of scraping the DOM &lpar;turbo-browser-mcp v0.7.6&rpar;](https://dev.to/tthanh2k6/reading-json-ld-and-nextdata-in-204-tokens-instead-of-scraping-the-dom-turbo-browser-mcp-5024)
 - [Probing Supabase RLS leaks with HEAD Prefer: count=exact &lpar;0 rows downloaded&rpar;](https://dev.to/tthanh2k6/probing-supabase-rls-leaks-with-head-prefer-countexact-0-rows-downloaded-4cif)
 - [Catching Column-Level Privilege Escalation, Non-Invoker Views, and Bundled Secrets in Supabase &lpar;v0.7.0&rpar;](https://dev.to/tthanh2k6/catching-column-level-privilege-escalation-non-invoker-views-and-bundled-secrets-in-supabase-paf)
-- [I Turned My 1,587-Skill Context Audit Into a Zero-Dependency CLI &lpar;mcp-diet&rpar;](https://dev.to/tthanh2k6/i-turned-my-1587-skill-context-audit-into-a-zero-dependency-cli-mcp-diet-41bk)
 <!-- BLOG-POST-LIST:END -->
 
 ### Certificates
