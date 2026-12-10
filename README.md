@@ -26,7 +26,7 @@ Full-stack developer in Ho Chi Minh City (UTC+7). I build low-token browser/desk
 ### What I work on
 
 - **AI agent automation & MCP tooling (Turbo Agent Stack):** [turbo-browser-mcp](https://github.com/Tthanh2k6/turbo-browser-mcp) (`v0.7.6`, 152+ stars, #7 Hacker News front page, 790+ tests, npm), [turbo-desktop](https://github.com/Tthanh2k6/turbo-desktop) (Windows UIA3 MCP), [turbo-android](https://github.com/Tthanh2k6/turbo-android) (Android accessibility MCP), [cdp-share](https://github.com/Tthanh2k6/cdp-share) (1-Allow Chrome CDP multiplexer), and [mcp-diet](https://github.com/Tthanh2k6/mcp-diet) (MCP schema token auditor).
-- **Supabase / Postgres security:** [supabase-rls-check](https://github.com/Tthanh2k6/supabase-rls-check) & [rlsguard](https://rlsguard-rho.vercel.app) — read-only CLI, live web scanner, MCP server and GitHub Action (17 catalog rules, leaked `service_role` key scanner, 133 tests on PostgreSQL 15, PyPI + Glama Grade A).
+- **Supabase / Postgres security:** [supabase-rls-check](https://github.com/Tthanh2k6/supabase-rls-check) & [AppLeakCheck](https://appleakcheck.vercel.app) (free leak check for Lovable/Bolt apps) — read-only CLI, live web scanner, MCP server and GitHub Action (17 catalog rules, leaked `service_role` key scanner, 133 tests on PostgreSQL 15, PyPI + Glama Grade A).
 - **Production mobile & full-stack:** Full-time developer at Madalena since March 2026, where I built and shipped the customer loyalty app (React Native, Expo, TypeScript), PHP REST API, and Electron admin solo (App Store and Google Play).
 
 ### Stack
